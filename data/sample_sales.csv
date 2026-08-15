@@ -1,0 +1,21 @@
+sale_id,date,customer,product,category,quantity,unit_price
+V001,2026-06-05,Ana,Mouse sem fio,Acessórios,2,89.90
+V002,2026-06-09,Bruno,Teclado mecânico,Acessórios,1,249.90
+V003,2026-06-14,Carla,Monitor 24,Monitores,1,899.00
+V004,2026-06-22,Diego,Webcam Full HD,Acessórios,1,219.50
+V005,2026-07-02,Elaine,Notebook Start,Computadores,1,3299.00
+V006,2026-07-08,Felipe,Headset USB,Áudio,2,179.90
+V007,2026-07-11,Gabriela,Mouse sem fio,Acessórios,3,89.90
+V008,2026-07-16,Hugo,Caixa de som,Áudio,1,299.00
+V009,2026-07-21,Isabela,Monitor 27,Monitores,1,1299.00
+V010,2026-07-27,João,Hub USB-C,Acessórios,2,139.90
+V011,2026-08-01,Karina,Notebook Pro,Computadores,1,4899.00
+V012,2026-08-03,Lucas,Teclado mecânico,Acessórios,2,249.90
+V013,2026-08-05,Marina,Monitor 24,Monitores,2,899.00
+V014,2026-08-06,Nicolas,Headset USB,Áudio,1,179.90
+V015,2026-08-08,Olívia,Mouse sem fio,Acessórios,4,89.90
+V016,2026-08-10,Paulo,Webcam Full HD,Acessórios,2,219.50
+V017,2026-08-11,Renata,Caixa de som,Áudio,1,299.00
+V018,2026-08-12,Sérgio,Hub USB-C,Acessórios,3,139.90
+V019,2026-08-13,Talita,Monitor 27,Monitores,1,1299.00
+V020,2026-08-14,Vinícius,Notebook Start,Computadores,1,3299.00

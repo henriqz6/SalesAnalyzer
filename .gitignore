@@ -1,0 +1,7 @@
+data/*.db
+reports/
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
